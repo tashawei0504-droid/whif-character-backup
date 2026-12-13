@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="google-site-verification" content="MsO6H6PlP3Ib-jMK1gfWZs4qabEKT-dr7zSSp3SamRI">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="WHIF 角色與世界觀資料備份工具：角色與世界觀匯出 Markdown、對話下載 HTML，支援批次掃描及圖片備份。">
+  <title>WHIF工作室文字備份｜角色與世界觀資料備份工具</title>
+  <link rel="icon" href="logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./"><img src="logo.png" alt="WHIF 備份圖示">WHIF工作室文字備份</a>
+      <nav aria-label="主選單">
+        <a href="#features">工具特色</a>
+        <a href="#install">安裝與使用</a>
+        <a href="#faq">常見問題</a>
+        <a href="privacy.html">隱私權政策</a>
+        <a href="terms.html">使用條款</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <div class="eyebrow">給創作者的角色資料備份工具</div>
+        <h1>你的創作，<br>留一份在身邊。</h1>
+        <p class="lead">將 WHIF 編輯器中的角色設定、世界觀與聊天室對話分別保存，留下每次備份的版本。角色與世界觀匯出整理後的 Markdown，聊天室對話維持離線 HTML，也可備份到自己的 Google 雲端硬碟。</p>
+        <div class="actions">
+          <a class="button" href="whif-backup-v0.1.22.zip" download>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            下載 whif-backup v0.1.22
+          </a>
+          <a class="button-secondary" href="#install">查看安裝步驟</a>
+        </div>
+        <div class="meta-chips">
+          <span class="chip">Windows Chrome 擴充功能</span>
+          <span class="chip">手動載入未封裝項目</span>
+          <span class="chip">唯讀擷取不改動原檔</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="logo-frame">
+          <img src="logo.png" alt="紫色 WHIF 字樣及綠色備份箭頭" width="280" height="280">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features" aria-label="工具功能">
+      <div class="section-header">
+        <h2>為什麼使用 whif-backup</h2>
+        <p>專為 WHIF 創作者設計的唯讀備份工作流，完整留存每一次心血。</p>
+      </div>
+      <div class="features">
+        <article class="card">
+          <div class="icon-badge">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          </div>
+          <h3>文字原貌保存</h3>
+          <p>保存編輯器提供的原始文字，包括主 Prompt、介紹、關鍵字簿、多組開場、徽章、指令、作者備註與聊天室對話。不改寫創作文字；Markdown 匯出會移除介面雜訊與重複內容。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge purple">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+          </div>
+          <h3>角色與世界觀分開</h3>
+          <p>以來源 ID 分開保存角色、世界觀與對話，每次掃描新增版本。也可從作品或角色列表一鍵批次掃描。搜尋、匯出、移除與回收區都在本機資料庫操作。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+          </div>
+          <h3>雲端位置自己選</h3>
+          <p>選擇性登入 Google，將角色／世界觀的 Markdown 與擷取到的圖片，以及對話 HTML，上傳到自己的資料夾。可啟用保存新備份後自動上傳。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="install">
+      <div class="section-header">
+        <h2>安裝與第一次備份</h2>
+        <p>三個步驟即可開始備份你的角色、世界觀與聊天紀錄。</p>
+      </div>
+      <div class="steps">
+        <article class="card">
+          <div class="number">1</div>
+          <h3>載入工具</h3>
+          <p>先將下載的 ZIP 解壓縮，找到裡面的 <strong>whif-backup</strong> 資料夾，放在固定位置。在 Chrome 開啟 <code>chrome://extensions</code>，打開「開發人員模式」，按「載入未封裝項目」，選擇這個解壓縮後的 <strong>whif-backup 資料夾（裡面有 manifest.json）</strong>。</p>
+        </article>
+        <article class="card">
+          <div class="number">2</div>
+          <h3>掃描或下載對話</h3>
+          <p>登入自己的 WHIF，開啟角色編輯頁或世界觀作品頁，再按工具圖示開始掃描。要批次備份，可從個人檔案或工作室列表一鍵掃描全部角色或世界觀；也可在單一聊天室下載離線 HTML。讀取對話前請取消對話框主題、切回預設樣式，並保持 WHIF 分頁開啟。</p>
+        </article>
+        <article class="card">
+          <div class="number">3</div>
+          <h3>核對並匯出</h3>
+          <p>在備份資料庫核對分頁與筆數，再匯出 Markdown，或用「下載圖片（依說明命名）」另外保存圖片。要使用雲端備份，可按「登入 Google」並指定放置位置。</p>
+        </article>
+      </div>
+
+      <div class="note">
+        <span class="badge-new">v0.1.22</span>
+        <span>角色與世界觀備份改用 Markdown，新增圖片下載、雲端圖片備份與一鍵批次掃描。</span>
+      </div>
+
+      <div class="changelog-grid">
+        <div class="changelog-card latest">
+          <div class="changelog-head">
+            <span class="badge-new">最新</span>
+            <h3>v0.1.22 更新內容</h3>
+          </div>
+          <ul>
+            <li><strong>整理後的 Markdown：</strong>角色／世界觀單筆、批次與雲端文字備份改用 <code>.md</code>，移除介面雜訊，整理關鍵字簿標題、標籤及情境圖片代碼對照。對話維持 <code>.html</code>；本機資料庫可匯入 Markdown，也能匯入舊版 JSON。</li>
+            <li><strong>圖片一起備份：</strong>掃描情境圖片時會逐列載入，擷取 WHIF 使用者上傳的圖片及說明。本機可依說明命名下載；Google Drive 備份也可上傳至「圖片」子資料夾，略過已存在的圖片。</li>
+            <li><strong>一鍵掃描全部角色或世界觀：</strong>自動捲動載入列表，由背景工作視窗依序掃描。可看進度與失敗統計，也可隨時停止批次。</li>
+            <li><strong>介面調整：</strong>彈出視窗改為單排四格；聊天室下載面板由 480px 縮至 260px，資料庫通知可捲動與關閉。</li>
+            <li><strong>修正與容量：</strong>改善世界觀介紹缺漏的誤判與雲端狀態顯示，新增擴充功能儲存權限以支援較大量的本機備份。</li>
+          </ul>
+        </div>
+
+        <details class="changelog-card">
+          <summary>v0.1.21 更新內容</summary>
+          <ul>
+            <li>因應 WHIF 後台改版，角色編輯頁識別分頁擴充為九個，新增「徽章 (badges)」分頁自動掃描支援。</li>
+            <li>支援多個徽章項目的切換擷取，完整保存徽章名稱、一行說明、獲得條件類型與敘述、顏色、形狀及類型設定。</li>
+            <li>當時的 JSON 與 Markdown 匯出已支援徽章欄位。</li>
+          </ul>
+        </details>
+
+        <details class="changelog-card">
+          <summary>v0.1.20 更新內容</summary>
+          <ul>
+            <li>新增單一聊天室完整對話讀取，保存至資料庫並下載為可離線閱讀的 HTML。</li>
+            <li>對話檔名自動使用角色名稱；使用者訊息靠右、角色訊息靠左並以不同底色顯示。</li>
+            <li>保留對話原文、換行、對話框引號與包裹內容區塊；三反引號內容顯示為程式碼區塊。</li>
+            <li>新增「下載對話」收折分類、搜尋、回收區，以及單份或自動 Google 雲端備份。</li>
+            <li>讀取期間切換 Chrome 分頁會暫停，回到 WHIF 後自動續讀；頁面已加入切回預設對話框主題與不要切換分頁的提醒。</li>
+            <li>角色與世界觀資料庫依名稱收合各版本，以底色區分目前雲端位置的備份狀態。</li>
+            <li>Markdown 保留原始文字與關鍵字標籤並移除工具技術資訊；JSON 保留完整資料。</li>
+          </ul>
+        </details>
+      </div>
+
+      <div class="update-box">
+        <h3>已安裝工具如何更新</h3>
+        <p>下載新版 ZIP 並解壓縮，把裡面 <strong>whif-backup 資料夾內的檔案</strong>覆蓋到原本安裝工具的資料夾。到 <code>chrome://extensions</code> 找到工具，按「重新載入」，關閉原本的備份資料庫分頁，再由工具圖示重新開啟。<strong>不要移除擴充功能，也不要清空備份。</strong></p>
+        <p class="small">若舊版本顯示「保存內容驗證失敗」，請保留原版本，更新後重新開啟 WHIF 對應的角色或世界觀編輯頁掃描。選取剛建立的新版本，驗證通過後再上傳。重新掃描以 WHIF 目前內容為準。</p>
+        <p class="small">固定擴充功能 ID：<code>fbdmcbepifjgnkaiiojdgelibgkpmaeo</code>。已有個人版的使用者請另行安裝；不同 ID 的本機備份需匯出 JSON 後再匯入。</p>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="section-header">
+        <h2>使用前你可能想知道</h2>
+        <p>關於資料安全、隱私權與備份範圍的常見問題。</p>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>工具會修改或發布我的 WHIF 角色嗎？</summary>
+          <p>不會。掃描只切換編輯分頁與展開已識別欄位，不按暫存或發布。Markdown 或舊版 JSON 匯入只寫入本機備份資料庫，不能直接還原到 WHIF。</p>
+        </details>
+        <details>
+          <summary>我的角色資料會傳給工具發布者嗎？</summary>
+          <p>程式沒有發布者的備份伺服器。角色資料保存在自己的瀏覽器，雲端功能透過 Google Drive API 上傳到登入帳號指定的位置。詳細資料使用方式請閱讀<a href="privacy.html">隱私權政策</a>。</p>
+        </details>
+        <details>
+          <summary>掃描通過就代表完全沒有遺漏嗎？</summary>
+          <p>掃描通過表示已識別分頁與筆數檢查通過，仍需核對其他彈窗、未支援欄位及世界觀。情境圖片可另行下載；未能擷取的圖片或欄位仍需核對。WHIF 改版可能需要更新工具。</p>
+        </details>
+        <details>
+          <summary>更新或移除工具會影響備份嗎？</summary>
+          <p>更新請保留相同固定 ID 與資料夾。移除擴充功能可能清除本機備份，請先匯出要保留的 Markdown、對話 HTML 與圖片。本機移除與清空回收區不會刪除 Google Drive 或已下載的檔案。</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="contact-card">
+        <div>
+          <h2>聯絡與問題回報</h2>
+          <p>如遇登入、資料使用或備份問題，歡迎來信回報。回報時可提供工具版本及錯誤文字；請勿附上密碼或驗證碼。</p>
+        </div>
+        <a class="button-secondary" href="mailto:tashawei0504@gmail.com">tashawei0504@gmail.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>WHIF工作室文字備份 · 獨立開發的輔助工具，與 WHIF 官方無隸屬關係。</p>
+    <div class="inline-links">
+      <a href="privacy.html">隱私權政策</a>
+      <a href="terms.html">使用條款</a>
+      <a href="logo.png" download>圖示 PNG</a>
+      <a href="logo-google.jpg" download>Google 用圖示 JPG</a>
+    </div>
+  </footer>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a693a774fbf64848',t:'MTc5NzE1MTEyMg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a693a774fbf64848',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
